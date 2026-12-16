@@ -16,6 +16,7 @@ yarn-error.log
 /.fleet
 /.idea
 /.vscode
+/.workbubuddy-ai
 
 # Firebase credentials — never commit real keys
 /storage/app/firebase/*.json
