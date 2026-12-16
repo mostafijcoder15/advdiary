@@ -1,0 +1,13 @@
+.dataTables_length{
+    margin-top: 15px!important;
+    margin-bottom: -32px!important;
+   }
+
+   .menu_open{
+    display: block!important;
+   }
+
+
+.disabled-link {
+  pointer-events: none;
+}

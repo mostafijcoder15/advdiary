@@ -1,0 +1,67 @@
+[16-Oct-2023 13:49:56 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.0.2". You are running 7.4.33. in /home/lawsuit/advdiary.lawsuitbd.com/vendor/composer/platform_check.php on line 24
+[24-Nov-2023 05:00:04 UTC] PHP Warning:  require(/home/arhouse/adv.arbitratorhouse.org/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/arhouse/adv.arbitratorhouse.org/public/index.php on line 34
+[24-Nov-2023 05:00:04 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/arhouse/adv.arbitratorhouse.org/public/../vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/arhouse/adv.arbitratorhouse.org/public/index.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/arhouse/adv.arbitratorhouse.org/public/index.php on line 34
+[24-Nov-2023 05:15:03 UTC] PHP Warning:  require(/home/arhouse/adv.arbitratorhouse.org/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/arhouse/adv.arbitratorhouse.org/public/index.php on line 34
+[24-Nov-2023 05:15:03 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/arhouse/adv.arbitratorhouse.org/public/../vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/arhouse/adv.arbitratorhouse.org/public/index.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/arhouse/adv.arbitratorhouse.org/public/index.php on line 34
+[24-Nov-2023 05:30:04 UTC] PHP Warning:  require(/home/arhouse/adv.arbitratorhouse.org/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/arhouse/adv.arbitratorhouse.org/public/index.php on line 34
+[24-Nov-2023 05:30:04 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/arhouse/adv.arbitratorhouse.org/public/../vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/arhouse/adv.arbitratorhouse.org/public/index.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/arhouse/adv.arbitratorhouse.org/public/index.php on line 34
+[24-Nov-2023 05:35:24 UTC] PHP Warning:  require(/home/arhouse/adv.arbitratorhouse.org/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/arhouse/adv.arbitratorhouse.org/public/index.php on line 34
+[24-Nov-2023 05:35:24 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/arhouse/adv.arbitratorhouse.org/public/../vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/arhouse/adv.arbitratorhouse.org/public/index.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/arhouse/adv.arbitratorhouse.org/public/index.php on line 34
+[24-Nov-2023 05:35:34 UTC] PHP Warning:  require(/home/arhouse/adv.arbitratorhouse.org/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/arhouse/adv.arbitratorhouse.org/public/index.php on line 34
+[24-Nov-2023 05:35:34 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/arhouse/adv.arbitratorhouse.org/public/../vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/arhouse/adv.arbitratorhouse.org/public/index.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/arhouse/adv.arbitratorhouse.org/public/index.php on line 34
+[24-Nov-2023 05:35:36 UTC] PHP Warning:  require(/home/arhouse/adv.arbitratorhouse.org/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/arhouse/adv.arbitratorhouse.org/public/index.php on line 34
+[24-Nov-2023 05:35:36 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/arhouse/adv.arbitratorhouse.org/public/../vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/arhouse/adv.arbitratorhouse.org/public/index.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/arhouse/adv.arbitratorhouse.org/public/index.php on line 34
+[24-Nov-2023 05:35:43 UTC] PHP Warning:  require(/home/arhouse/adv.arbitratorhouse.org/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/arhouse/adv.arbitratorhouse.org/public/index.php on line 34
+[24-Nov-2023 05:35:43 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/arhouse/adv.arbitratorhouse.org/public/../vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/arhouse/adv.arbitratorhouse.org/public/index.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/arhouse/adv.arbitratorhouse.org/public/index.php on line 34
+[24-Nov-2023 05:36:03 UTC] PHP Warning:  require(/home/arhouse/adv.arbitratorhouse.org/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/arhouse/adv.arbitratorhouse.org/public/index.php on line 34
+[24-Nov-2023 05:36:03 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/arhouse/adv.arbitratorhouse.org/public/../vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/arhouse/adv.arbitratorhouse.org/public/index.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/arhouse/adv.arbitratorhouse.org/public/index.php on line 34
+[24-Nov-2023 05:36:12 UTC] PHP Warning:  require(/home/arhouse/adv.arbitratorhouse.org/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/arhouse/adv.arbitratorhouse.org/public/index.php on line 34
+[24-Nov-2023 05:36:12 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/arhouse/adv.arbitratorhouse.org/public/../vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/arhouse/adv.arbitratorhouse.org/public/index.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/arhouse/adv.arbitratorhouse.org/public/index.php on line 34
+[24-Nov-2023 05:36:28 UTC] PHP Warning:  require(/home/arhouse/adv.arbitratorhouse.org/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/arhouse/adv.arbitratorhouse.org/public/index.php on line 34
+[24-Nov-2023 05:36:28 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/arhouse/adv.arbitratorhouse.org/public/../vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/arhouse/adv.arbitratorhouse.org/public/index.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/arhouse/adv.arbitratorhouse.org/public/index.php on line 34
+[24-Nov-2023 05:37:18 UTC] PHP Warning:  require(/home/arhouse/adv.arbitratorhouse.org/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/arhouse/adv.arbitratorhouse.org/public/index.php on line 34
+[24-Nov-2023 05:37:18 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/arhouse/adv.arbitratorhouse.org/public/../vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/arhouse/adv.arbitratorhouse.org/public/index.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/arhouse/adv.arbitratorhouse.org/public/index.php on line 34
+[24-Nov-2023 05:45:02 UTC] PHP Warning:  require(/home/arhouse/adv.arbitratorhouse.org/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/arhouse/adv.arbitratorhouse.org/public/index.php on line 34
+[24-Nov-2023 05:45:02 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/arhouse/adv.arbitratorhouse.org/public/../vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/arhouse/adv.arbitratorhouse.org/public/index.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/arhouse/adv.arbitratorhouse.org/public/index.php on line 34
+[24-Nov-2023 05:56:25 UTC] PHP Warning:  require(/home/arhouse/adv.arbitratorhouse.org/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/arhouse/adv.arbitratorhouse.org/public/index.php on line 34
+[24-Nov-2023 05:56:25 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/arhouse/adv.arbitratorhouse.org/public/../vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/arhouse/adv.arbitratorhouse.org/public/index.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/arhouse/adv.arbitratorhouse.org/public/index.php on line 34
+[24-Nov-2023 05:57:15 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.1.0". You are running 8.0.29. in /home/arhouse/adv.arbitratorhouse.org/vendor/composer/platform_check.php on line 24

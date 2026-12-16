@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.lawsuitbd.advdiary",
+      "sha256_cert_fingerprints": [
+        "F4:DD:48:DE:C6:63:42:36:C6:EE:40:DB:D6:06:A3:C8:CE:4D:27:36:29:50:64:90:06:29:CF:67:07:EB:3B:F9"
+      ]
+    }
+  }
+]

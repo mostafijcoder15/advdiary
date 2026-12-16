@@ -1,0 +1,14 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "<APPLE_TEAM_ID>.com.lawsuitbd.advdiary.advdiary",
+        "paths": [
+          "/app",
+          "/app/*"
+        ]
+      }
+    ]
+  }
+}

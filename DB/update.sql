@@ -1,0 +1,12 @@
+CREATE TABLE `user_feedbacks` (
+	`id` INT(11) NOT NULL AUTO_INCREMENT,
+	`user_id` INT(11) NULL DEFAULT NULL,
+	`feedback` TEXT NULL DEFAULT NULL COLLATE 'utf8_general_ci',
+	`status` TINYINT(4) NULL DEFAULT '1',
+	`created_at` TIMESTAMP NULL DEFAULT NULL,
+	`updated_at` TIMESTAMP NULL DEFAULT NULL,
+	PRIMARY KEY (`id`) USING BTREE
+)
+COLLATE='utf8_general_ci'
+ENGINE=INNODB
+;

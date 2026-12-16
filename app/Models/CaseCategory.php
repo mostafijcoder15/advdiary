@@ -1,0 +1,19 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Factories\HasFactory;
+use Illuminate\Database\Eloquent\Model;
+
+class CaseCategory extends Model
+{
+    use HasFactory;
+
+    public function user(){
+        return $this->belongsTo('App\Models\User','user_id');
+    }
+
+    public function categories_used(){
+        return $this->hasMany('App\Models\CaseRegistration','category_id');
+    }
+}

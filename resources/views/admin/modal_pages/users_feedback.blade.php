@@ -1,0 +1,108 @@
+@extends('admin.modal_pages.base')
+<style>
+    .listFlag{
+        height: 20px;
+        border-radius: 50%;
+        width: 20px;
+        margin-right: 5px;
+    }
+
+    .btn1{
+        background-color: #141639c4 !important;
+        color:white !important;
+        border-radius: 20px;
+        box-shadow:none !important;
+    }
+    .btn1:hover{
+        background: #ffff !important;
+        color: #141639c4 !important;
+        border-radius: 20px;
+        border: 1px solid #141639c4;
+    }
+    .clear-btn{
+        border-radius: 18px 18px 18px 18px;
+        color: white;
+        font-weight: 700;
+        height: 34px;
+        margin-top: 5.5px;
+        width: 5%;
+        background-color: #ffbd59 !important;
+        border: 1px solid #ffbd59;
+    }
+    .clear-btn:hover{
+        border: 1px solid  #ffbd59;
+        width: 5%;
+        border-radius: 18px 18px 18px 18px;
+        background-color: white !important;
+        color: #ffbd59 !important;
+        font-weight: 700;
+        height: 34px;
+        margin-top: 5.5px;
+    }
+</style>
+@section('main')
+<div class="container" style="background-color: white; border-radius: 6px;">
+    <div class="row">
+        <div class="col-md-12 p-3">
+            <form class="form_submit" action="{{ route('modal-post',['name'=>'add_user_feedback']) }}" method="POST" enctype="multipart/form-data">
+            {{ csrf_field() }}
+            <input type="hidden" name="user_id" value="{{ $user->id }}">
+                <div class="row">
+                    <div class="col-md-12">
+                        <div class="mb-3">
+                            <label class="form-label">Feedback</label>
+                            <div class="form-icon position-relative">
+                                <textarea class="form-control" name="feedback" id="feedback" placeholder="Enter Feedback" rows="3" cols="5" required></textarea>
+                            </div>
+                        </div>
+                    </div> 
+                    <div class="col-md-12">
+                        <div class="mt-2 text-center">
+                            <button type="button" class="btn clear-btn" style="font-size: 13px; height: auto; width: auto; margin: 0px;">
+                                Cancel
+                            </button>
+                            <button type="submit" class="btn btn1" style="padding: 5px 18px;">
+                                {{ __('Save') }}
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </form>
+
+            <div id="feedback_list" class="mt-3"></div>
+
+            
+        </div>
+    </div>
+</div>
+
+<input type="hidden" value="{{url('/')}}" id="base">
+<script>
+
+    $(function(){
+        // $('.select2').select2();
+        $('#modal_page_footer').hide();
+
+        $('.clear-btn').on('click', function(){
+            window.location.reload();
+        });
+
+        fetch_sub_content(
+            '#feedback_list',"{{ route('sub-content', ['name'=>'user_feedback_list','user_id'=>$user->id]) }}"
+        );
+
+         $('.form_submit').on('submit', function(event){ 
+            event.preventDefault(); 
+            var self = $(this); 
+            ajax_form(self, function(self){ 
+                $('#feedback').val('');
+                fetch_sub_content(
+                    '#feedback_list',"{{ route('sub-content', ['name'=>'user_feedback_list','user_id'=>$user->id]) }}"
+                );
+            });
+        });
+    });
+
+
+    </script>
+@endsection

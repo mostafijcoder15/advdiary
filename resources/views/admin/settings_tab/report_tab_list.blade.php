@@ -1,0 +1,63 @@
+<style>
+.custom-tab-nav {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.custom-tab-link {
+    display: inline-block;
+    padding: 8px 15px;
+    border-radius: 50px;
+    background-color: #e9ecef;
+    color: #333;
+    text-decoration: none;
+    border: 1px solid #dee2e6;
+    transition: all 0.3s ease;
+    font-weight: 500;
+}
+
+.custom-tab-link:hover {
+    background-color: #141639c4;
+    color: #fff;
+    border-color: #141639c4;
+}
+
+.custom-tab-link.active {
+    background-color: #141639c4;
+    color: #fff;
+    border-color: #141639c4;
+}
+
+
+
+</style>
+
+
+<ul class="custom-tab-nav d-flex flex-wrap p-3 bg-white border rounded shadow-sm mb-3 list-unstyled" id="custom-tab" role="tablist">
+    @if(admin_has_permission('Court Report'))
+        <li class="custom-tab-item me-2 mb-2" role="presentation">
+            <a class="custom-tab-link {{ active(url('dashboard/cort/report')) }}" href="{{ url('dashboard/cort/report') }}">
+                Court Wise Case Report
+            </a>
+        </li>
+    @endif
+    @if(admin_has_permission('Client Report'))
+        <li class="custom-tab-item me-2 mb-2" role="presentation">
+            <a class="custom-tab-link {{ active(url('dashboard/client/report')) }}" href="{{ url('dashboard/client/report') }}">
+                Client Report
+            </a>
+        </li>
+    @endif
+    @if(admin_has_permission('Case Filter Report'))
+        <li class="custom-tab-item me-2 mb-2" role="presentation">
+            <a class="custom-tab-link {{ active(url('dashboard/case-filter-report')) }}" href="{{ url('dashboard/case-filter-report') }}">
+            Case Filtering Report
+            </a>
+        </li>
+    @endif
+
+</ul>
+
+
+

@@ -1,0 +1,7 @@
+# Must have no extension; force JSON content type (docs/deep_linking_server_setup.md)
+<Files "apple-app-site-association">
+    ForceType application/json
+</Files>
+<Files "assetlinks.json">
+    ForceType application/json
+</Files>
